@@ -1,0 +1,52 @@
+/* shared styles */
+/* button styles for header */
+
+ul{
+    display: flex;
+    gap: 32px;
+    align-items: center;
+}
+ul li{
+    list-style-type: none;
+    font-weight: medium;
+    font-size: 16px;
+    
+}
+.btn-primary{
+    margin-right: 120px;
+    background-color: #469165;
+    border-radius: 4px;
+    color: #FFFFFF;
+    font-weight: 600px;
+    padding: 12px 16px;
+    cursor: pointer;
+    border: none;
+}
+.btn-primary:hover{
+    background-color: white;
+    color: green;
+    border: 1px solid green;
+}
+img{
+    margin-left: 120px;
+    vertical-align: middle;
+    
+}
+/* main styles */
+/* header */
+body{
+    max-width: 1600px;
+    margin: 0px auto;
+    box-sizing: border-box;
+}
+
+.inter-font{
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+}
