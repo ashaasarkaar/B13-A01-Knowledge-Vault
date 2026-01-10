@@ -122,3 +122,56 @@ span{
     border: 1px solid #30B868;
     cursor: pointer;
 }
+
+
+/* card section styles */
+.card-section{
+    text-align: center;
+}
+.card-section-title{
+    font-weight: bold;
+    font-size: 48px;
+    color: #001931;
+}
+.cs-description{
+    color: #627382;
+    font-size: 16px;
+    line-height: 20px;
+
+}
+.card-container{
+    display: flex;
+    margin-top: 44px;
+    margin-left: 120px;
+    margin-right: 120px;
+    gap: 24px;
+   
+}
+
+.card{
+    width: 322px;
+    height: 300px;
+    padding: 24px;
+    box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.06);
+    border-radius: 8px;
+    
+}
+
+.card-title{
+    font-weight: 600px;
+    font-size: 24px;
+    color: #001931;
+}
+.card-description{
+    color: #627382;
+    font-size: 16px;
+}
+
+/* bg image */
+
+.card img{
+    background-color: #F95555;
+    border-radius: 50%;
+    padding: 20px;
+    margin: 45px 0px 16px 0px;   
+}
