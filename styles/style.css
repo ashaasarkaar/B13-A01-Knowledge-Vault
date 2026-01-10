@@ -154,6 +154,7 @@ span{
     padding: 24px;
     box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.06);
     border-radius: 8px;
+    border: none;
     
 }
 
@@ -175,3 +176,85 @@ span{
     padding: 20px;
     margin: 45px 0px 16px 0px;   
 }
+
+
+/* Brain section styles */
+.brain-section{
+     margin: 120px auto;
+}
+.brain-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+.brain-img{
+    border-radius: 12px;
+
+}
+
+.brain-title{
+    color: #469165;
+    font-size: 16px;
+}
+.brain-heading{
+    color: #001931;
+    font-size: 48px;
+    font-weight: bold;
+}
+.brain-description{
+    color: #627382;
+    font-size: 16px;
+}
+
+.mark-text{
+    display: flex;
+    align-items: center;
+}
+
+.mark-text img{
+    width: 20px;
+    height: 20px;
+}
+
+/*Think Section */
+.think-section{
+    margin: 120px;
+}
+.think-container{
+    background-color: #F7F6F2;
+    text-align: center;
+    padding: 80px 40px;
+}
+.think-title{
+    font-weight: bold;
+    font-size: 40px;
+    color: #001931;
+}
+.think-description{
+    color: #627382;
+    font-size: 16px;
+}
+.credit-card{
+    color: #627382;
+}
+
+/* footer section */
+footer{
+    background-color: #001931;
+    color: white;
+    text-align: center;
+    padding: 120px 120px 30px 120px;
+}
+
+.footer-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+hr{
+    margin-top: 80px;
+}
+
+
+
