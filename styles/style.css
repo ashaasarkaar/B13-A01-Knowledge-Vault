@@ -41,7 +41,7 @@ img{
 /* header */
 body{
     margin: 0px auto;
-    box-sizing: border-box;
+    /* box-sizing: border-box; */
 }
 
 .inter-font{
@@ -190,7 +190,6 @@ span{
 }
 .brain-img{
     border-radius: 12px;
-
 }
 
 .brain-title{
@@ -254,7 +253,15 @@ footer{
 }
 hr{
     margin-top: 80px;
+    color: rgb(5, 31, 55);
 }
+
+footer a i{
+    text-decoration: none;
+    color: white;
+}
+
+
 
 
 
